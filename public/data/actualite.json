@@ -1,10 +1,21 @@
 {
- "updated_at": "2026-12-06T23:39:00+00:00",
- "checked_at": "2026-12-06T23:39:00+00:00",
+ "updated_at": "2026-12-07T19:05:24+00:00",
+ "checked_at": "2026-12-07T19:05:24+00:00",
  "failed": [
   "Présidence du Conseil européen"
  ],
  "events": [
+  {
+   "id": "fac_04dec26_576_e.htm",
+   "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
+   "context": "WTO members concluded the second review of the Trade Facilitation Agreement (TFA) at a meeting of the Committee on Trade Facilitation on 4 December 2026. Members adopted 19 recommendations aimed at improving the implementation and operation of the Agreement, as well as the work of the Committee. The recommendations focus on sharing experiences, enhancing implementation, and strengthening technical assistance and capacity-building.",
+   "topic": "Commerce et coopération internationale",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T00:00:00+00:00",
+   "source": "OMC · communiqués",
+   "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
+  },
   {
    "id": "human-rights-council-renews-eu-sanctions-regime-for-five-years",
    "title": "Droits de l'homme: le Conseil renouvelle le régime de sanctions de l'UE pour une durée de cinq ans",
@@ -201,7 +212,7 @@
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "uk",
@@ -210,7 +221,7 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "de",
@@ -219,7 +230,7 @@
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "ca",
@@ -228,7 +239,7 @@
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "eu",
@@ -246,7 +257,7 @@
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "jp",
@@ -255,7 +266,7 @@
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "au",
@@ -264,7 +275,7 @@
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   },
   {
    "id": "es",
@@ -273,14 +284,14 @@
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
    "date": "2026-12-07",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   }
  ],
  "decisions": [
   {
    "id": "ecb",
    "date": "2026-10-29",
-   "retrieved_at": "2026-12-06T23:39:00+00:00",
+   "retrieved_at": "2026-12-07T19:05:24+00:00",
    "source": "Banque centrale européenne",
    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
    "movement": "unchanged"
@@ -288,7 +299,7 @@
   {
    "id": "fed",
    "date": "2026-10-28",
-   "retrieved_at": "2026-12-06T23:39:00+00:00",
+   "retrieved_at": "2026-12-07T19:05:24+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
    "movement": "unchanged"
@@ -296,7 +307,7 @@
   {
    "id": "boe",
    "date": "2026-11-04",
-   "retrieved_at": "2026-12-06T23:39:00+00:00",
+   "retrieved_at": "2026-12-07T19:05:24+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
    "movement": "up"
@@ -304,7 +315,7 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-06T23:39:00+00:00",
+   "retrieved_at": "2026-12-07T19:05:24+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
@@ -312,7 +323,7 @@
   {
    "id": "snb",
    "date": "2026-09-24",
-   "retrieved_at": "2026-12-06T23:39:00+00:00",
+   "retrieved_at": "2026-12-07T19:05:24+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
    "movement": "unchanged"
@@ -328,7 +339,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-06T23:39:00+00:00"
+   "retrieved_at": "2026-12-07T19:05:24+00:00"
   }
  ]
 }
