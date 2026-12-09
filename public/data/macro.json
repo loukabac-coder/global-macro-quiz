@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T20:41:22+00:00",
- "checked_at": "2026-12-09T20:41:22+00:00",
+ "updated_at": "2026-12-09T22:26:47+00:00",
+ "checked_at": "2026-12-09T22:26:47+00:00",
  "failed": [
   "ecb_deposit_rate",
   "index_nikkei",
@@ -29,7 +29,7 @@
    "source": "Réserve fédérale via FRED (DFEDTARU)",
    "max_age_days": 120,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:13+00:00",
+   "retrieved_at": "2026-12-09T22:26:44+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "change_date": "2026-09-17",
@@ -66,15 +66,15 @@
   },
   "us_10y": {
    "label": "Rendement du Treasury américain à 10 ans",
-   "value": 5.01,
+   "value": 4.92,
    "unit": "%",
-   "ref_date": "2026-12-08",
+   "ref_date": "2026-12-09",
    "source": "Trésor américain (Daily Treasury Par Yield Curve, 10 ans)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
-   "previous_date": "2026-12-07",
+   "previous_date": "2026-12-08",
    "previous_value": 5.01
   },
   "eurusd": {
@@ -85,7 +85,7 @@
    "source": "BCE (EXR/D.USD.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
    "previous_date": "2026-12-08",
@@ -99,7 +99,7 @@
    "source": "EIA via FRED (DCOILBRENTEU)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "previous_date": "2026-12-07",
@@ -113,7 +113,7 @@
    "source": "EIA via FRED (DCOILWTICO)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "previous_date": "2026-12-07",
@@ -121,13 +121,13 @@
   },
   "gold": {
    "label": "Or (once troy, contrat à terme)",
-   "value": 3803.60009765625,
+   "value": 3858.800048828125,
    "unit": "$/once",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (GC=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
    "previous_date": "2026-12-08",
@@ -146,13 +146,13 @@
   },
   "copper": {
    "label": "Cuivre (livre, contrat à terme)",
-   "value": 5.622499942779541,
+   "value": 5.690499782562256,
    "unit": "$/livre",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (HG=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/HG%3DF/",
    "previous_date": "2026-12-08",
@@ -166,7 +166,7 @@
    "source": "BCE (EXR/D.JPY.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.JPY.EUR.SP00.A",
    "previous_date": "2026-12-08",
@@ -180,7 +180,7 @@
    "source": "BCE (EXR/D.GBP.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A",
    "previous_date": "2026-12-08",
@@ -362,7 +362,7 @@
    "source": "Réserve fédérale via FRED (DFEDTARL)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:13+00:00",
+   "retrieved_at": "2026-12-09T22:26:44+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARL",
    "change_date": "2026-09-17",
@@ -378,7 +378,7 @@
    "source": "BRI · taux directeur de référence (GB)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:19+00:00",
+   "retrieved_at": "2026-12-09T22:26:44+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.GB",
    "change_date": "2026-11-05",
@@ -394,7 +394,7 @@
    "source": "BRI · taux directeur de référence (JP)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:19+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.JP",
    "change_date": "2026-09-24",
@@ -410,7 +410,7 @@
    "source": "BRI · taux directeur de référence (CH)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.CH",
    "previous_date": "2026-11-24",
@@ -424,7 +424,7 @@
    "source": "BCE (EXR/D.CHF.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CHF.EUR.SP00.A",
    "previous_date": "2026-12-08",
@@ -438,7 +438,7 @@
    "source": "BCE · cours de référence croisé",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html",
    "previous_date": "2026-12-08",
@@ -452,7 +452,7 @@
    "source": "Yahoo Finance (ZW=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/ZW%3DF/",
    "previous_date": "2026-12-08",
@@ -466,7 +466,7 @@
    "source": "Yahoo Finance (CC=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/CC%3DF/",
    "previous_date": "2026-12-08",
@@ -480,7 +480,7 @@
    "source": "Yahoo Finance (^FCHI, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EFCHI/",
    "previous_date": "2026-12-08",
@@ -488,13 +488,13 @@
   },
   "index_sp500": {
    "label": "S&P 500 · États-Unis",
-   "value": 7195.6201171875,
+   "value": 7258.06982421875,
    "unit": "points",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (^GSPC, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
    "previous_date": "2026-12-08",
@@ -502,13 +502,13 @@
   },
   "index_nasdaq100": {
    "label": "Nasdaq-100 · États-Unis",
-   "value": 26518.21875,
+   "value": 26852.439453125,
    "unit": "points",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (^NDX, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5ENDX/",
    "previous_date": "2026-12-08",
@@ -522,7 +522,7 @@
    "source": "Yahoo Finance (^GDAXI, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EGDAXI/",
    "previous_date": "2026-12-08",
@@ -536,7 +536,7 @@
    "source": "Yahoo Finance (^FTSE, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
    "previous_date": "2026-12-08",
@@ -564,7 +564,7 @@
    "source": "Yahoo Finance (^STOXX50E, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:47+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E/",
    "previous_date": "2026-12-08",
@@ -572,13 +572,13 @@
   },
   "brent_future": {
    "label": "Brent · contrat à terme",
-   "value": 87.58000183105469,
+   "value": 88.12999725341797,
    "unit": "$/baril",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (BZ=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
    "previous_date": "2026-12-08",
@@ -586,13 +586,13 @@
   },
   "wti_future": {
    "label": "WTI · contrat à terme",
-   "value": 81.80000305175781,
+   "value": 82.3499984741211,
    "unit": "$/baril",
    "ref_date": "2026-12-09",
    "source": "Yahoo Finance (CL=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-09T20:41:22+00:00",
+   "retrieved_at": "2026-12-09T22:26:45+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/CL%3DF/",
    "previous_date": "2026-12-08",
@@ -909,103 +909,103 @@
  },
  "checks": {
   "ecb_deposit_rate": {
-   "at": "2026-12-09T20:41:12+00:00",
+   "at": "2026-12-09T22:26:43+00:00",
    "ok": false
   },
   "fed_target_upper": {
-   "at": "2026-12-09T20:41:13+00:00",
+   "at": "2026-12-09T22:26:44+00:00",
    "ok": true
   },
   "fed_target_lower": {
-   "at": "2026-12-09T20:41:13+00:00",
+   "at": "2026-12-09T22:26:44+00:00",
    "ok": true
   },
   "boe_rate": {
-   "at": "2026-12-09T20:41:19+00:00",
+   "at": "2026-12-09T22:26:44+00:00",
    "ok": true
   },
   "boj_rate": {
-   "at": "2026-12-09T20:41:19+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "snb_rate": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "us_10y": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "eurusd": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "brent": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "wti": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "gold": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "copper": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "eurjpy": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "eurgbp": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "eurchf": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "usdjpy": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "wheat_price": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "cocoa_price": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_cac": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_sp500": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_nasdaq100": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_dax": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_ftse": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "index_nikkei": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": false
   },
   "index_stoxx": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:47+00:00",
    "ok": true
   },
   "us_cpi_yoy": {
@@ -1021,11 +1021,11 @@
    "ok": true
   },
   "brent_future": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "wti_future": {
-   "at": "2026-12-09T20:41:22+00:00",
+   "at": "2026-12-09T22:26:45+00:00",
    "ok": true
   },
   "copper_imf": {
