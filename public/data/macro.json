@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-10T10:51:11+00:00",
- "checked_at": "2026-12-10T10:51:11+00:00",
+ "updated_at": "2026-12-10T22:28:28+00:00",
+ "checked_at": "2026-12-10T22:28:28+00:00",
  "failed": [
   "ecb_deposit_rate",
-  "us_cpi_yoy"
+  "index_nikkei"
  ],
  "indicators": {
   "ecb_deposit_rate": {
@@ -28,7 +28,7 @@
    "source": "Réserve fédérale via FRED (DFEDTARU)",
    "max_age_days": 120,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:52+00:00",
+   "retrieved_at": "2026-12-10T22:28:23+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARU",
    "change_date": "2026-09-17",
@@ -44,7 +44,7 @@
    "source": "Eurostat (prc_hicp_minr, EA)",
    "max_age_days": 65,
    "frequency": "monthly",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "e",
    "previous_date": "2026-10-01",
    "previous_value": 4.0
@@ -57,7 +57,7 @@
    "source": "BLS via FRED (UNRATE)",
    "max_age_days": 65,
    "frequency": "monthly",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/UNRATE",
    "previous_date": "2026-10-01",
@@ -65,30 +65,30 @@
   },
   "us_10y": {
    "label": "Rendement du Treasury américain à 10 ans",
-   "value": 4.92,
+   "value": 4.93,
    "unit": "%",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "Trésor américain (Daily Treasury Par Yield Curve, 10 ans)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
-   "previous_date": "2026-12-08",
-   "previous_value": 5.01
+   "previous_date": "2026-12-09",
+   "previous_value": 4.92
   },
   "eurusd": {
    "label": "EUR/USD (taux de référence BCE)",
-   "value": 1.088,
+   "value": 1.0855,
    "unit": "",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "BCE (EXR/D.USD.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
-   "previous_date": "2026-12-08",
-   "previous_value": 1.0846
+   "previous_date": "2026-12-09",
+   "previous_value": 1.088
   },
   "brent": {
    "label": "Brent, prix au comptant",
@@ -98,7 +98,7 @@
    "source": "EIA via FRED (DCOILBRENTEU)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
    "previous_date": "2026-12-07",
@@ -112,7 +112,7 @@
    "source": "EIA via FRED (DCOILWTICO)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DCOILWTICO",
    "previous_date": "2026-12-07",
@@ -120,13 +120,13 @@
   },
   "gold": {
    "label": "Or (once troy, contrat à terme)",
-   "value": 3794.10009765625,
+   "value": 3705.39990234375,
    "unit": "$/once",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (GC=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
    "previous_date": "2026-12-09",
@@ -136,22 +136,24 @@
    "label": "Inflation IPC-U américaine sur 12 mois, non désaisonnalisée",
    "value": 3.7,
    "unit": "%",
-   "ref_date": "2026-09-01",
+   "ref_date": "2026-11-01",
    "source": "BLS via FRED (CPIAUCNS, non désaisonnalisé)",
    "max_age_days": 65,
    "frequency": "monthly",
-   "retrieved_at": "2026-12-04T14:42:36+00:00",
-   "status": null
+   "retrieved_at": "2026-12-10T22:28:24+00:00",
+   "status": null,
+   "previous_date": "2026-09-01",
+   "previous_value": 3.7
   },
   "copper": {
    "label": "Cuivre (livre, contrat à terme)",
-   "value": 5.631499767303467,
+   "value": 5.504499912261963,
    "unit": "$/livre",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (HG=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/HG%3DF/",
    "previous_date": "2026-12-09",
@@ -159,31 +161,31 @@
   },
   "eurjpy": {
    "label": "EUR/JPY (taux de référence BCE)",
-   "value": 175.38,
+   "value": 174.98,
    "unit": "¥/€",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "BCE (EXR/D.JPY.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.JPY.EUR.SP00.A",
-   "previous_date": "2026-12-08",
-   "previous_value": 174.25
+   "previous_date": "2026-12-09",
+   "previous_value": 175.38
   },
   "eurgbp": {
    "label": "EUR/GBP (taux de référence BCE)",
-   "value": 0.8339,
+   "value": 0.83418,
    "unit": "£/€",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "BCE (EXR/D.GBP.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A",
-   "previous_date": "2026-12-08",
-   "previous_value": 0.8349
+   "previous_date": "2026-12-09",
+   "previous_value": 0.8339
   },
   "gdp_fra": {
    "label": "PIB nominal · France",
@@ -193,7 +195,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=FRA",
    "previous_date": "2024-01-01",
@@ -207,7 +209,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=USA",
    "previous_date": "2024-01-01",
@@ -221,7 +223,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CHN",
    "previous_date": "2024-01-01",
@@ -235,7 +237,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=DEU",
    "previous_date": "2024-01-01",
@@ -249,7 +251,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=JPN",
    "previous_date": "2024-01-01",
@@ -263,7 +265,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=IND",
    "previous_date": "2024-01-01",
@@ -277,7 +279,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=GBR",
    "previous_date": "2024-01-01",
@@ -291,7 +293,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ITA",
    "previous_date": "2024-01-01",
@@ -305,7 +307,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=BRA",
    "previous_date": "2024-01-01",
@@ -319,7 +321,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=CAN",
    "previous_date": "2024-01-01",
@@ -333,7 +335,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=KOR",
    "previous_date": "2024-01-01",
@@ -347,7 +349,7 @@
    "source": "Banque mondiale · PIB en dollars courants (NY.GDP.MKTP.CD)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=ESP",
    "previous_date": "2024-01-01",
@@ -361,7 +363,7 @@
    "source": "Réserve fédérale via FRED (DFEDTARL)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:52+00:00",
+   "retrieved_at": "2026-12-10T22:28:23+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/DFEDTARL",
    "change_date": "2026-09-17",
@@ -377,7 +379,7 @@
    "source": "BRI · taux directeur de référence (GB)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:24+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.GB",
    "change_date": "2026-11-05",
@@ -393,7 +395,7 @@
    "source": "BRI · taux directeur de référence (JP)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:24+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.JP",
    "change_date": "2026-09-24",
@@ -409,7 +411,7 @@
    "source": "BRI · taux directeur de référence (CH)",
    "max_age_days": 14,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:24+00:00",
    "status": null,
    "source_url": "https://data.bis.org/topics/CBPOL/BIS%2CWS_CBPOL%2C1.0/D.CH",
    "previous_date": "2026-12-01",
@@ -417,41 +419,41 @@
   },
   "eurchf": {
    "label": "EUR/CHF (taux de référence BCE)",
-   "value": 0.9303,
+   "value": 0.9324,
    "unit": "CHF/€",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "BCE (EXR/D.CHF.EUR.SP00.A)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "A",
    "source_url": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CHF.EUR.SP00.A",
-   "previous_date": "2026-12-08",
-   "previous_value": 0.9278
+   "previous_date": "2026-12-09",
+   "previous_value": 0.9303
   },
   "usdjpy": {
    "label": "USD/JPY (cours croisé BCE)",
-   "value": 161.19485294117646,
+   "value": 161.19760479041918,
    "unit": "¥/$",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "BCE · cours de référence croisé",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html",
-   "previous_date": "2026-12-08",
-   "previous_value": 160.65830721003135
+   "previous_date": "2026-12-09",
+   "previous_value": 161.19485294117646
   },
   "wheat_price": {
    "label": "Blé Chicago · contrat à terme",
-   "value": 573.0,
+   "value": 566.25,
    "unit": "¢/boisseau",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (ZW=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/ZW%3DF/",
    "previous_date": "2026-12-09",
@@ -459,13 +461,13 @@
   },
   "cocoa_price": {
    "label": "Cacao New York · contrat à terme",
-   "value": 5321.0,
+   "value": 5177.0,
    "unit": "$/tonne",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (CC=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/CC%3DF/",
    "previous_date": "2026-12-09",
@@ -473,13 +475,13 @@
   },
   "index_cac": {
    "label": "CAC 40 · France",
-   "value": 8336.33984375,
+   "value": 8260.8095703125,
    "unit": "points",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^FCHI, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EFCHI/",
    "previous_date": "2026-12-09",
@@ -487,41 +489,41 @@
   },
   "index_sp500": {
    "label": "S&P 500 · États-Unis",
-   "value": 7258.06982421875,
+   "value": 7046.56982421875,
    "unit": "points",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^GSPC, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EGSPC/",
-   "previous_date": "2026-12-08",
-   "previous_value": 7257.080078125
+   "previous_date": "2026-12-09",
+   "previous_value": 7258.06982421875
   },
   "index_nasdaq100": {
    "label": "Nasdaq-100 · États-Unis",
-   "value": 26852.439453125,
+   "value": 25980.1171875,
    "unit": "points",
-   "ref_date": "2026-12-09",
+   "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^NDX, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5ENDX/",
-   "previous_date": "2026-12-08",
-   "previous_value": 26691.380859375
+   "previous_date": "2026-12-09",
+   "previous_value": 26852.439453125
   },
   "index_dax": {
    "label": "DAX · Allemagne",
-   "value": 25819.05078125,
+   "value": 25605.05078125,
    "unit": "points",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^GDAXI, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EGDAXI/",
    "previous_date": "2026-12-09",
@@ -529,13 +531,13 @@
   },
   "index_ftse": {
    "label": "FTSE 100 · Royaume-Uni",
-   "value": 10931.240234375,
+   "value": 10877.3203125,
    "unit": "points",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^FTSE, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5EFTSE/",
    "previous_date": "2026-12-09",
@@ -557,13 +559,13 @@
   },
   "index_stoxx": {
    "label": "EURO STOXX 50 · Zone euro",
-   "value": 6171.68017578125,
+   "value": 6120.9599609375,
    "unit": "points",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (^STOXX50E, indice)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:51:11+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/%5ESTOXX50E/",
    "previous_date": "2026-12-09",
@@ -571,13 +573,13 @@
   },
   "brent_future": {
    "label": "Brent · contrat à terme",
-   "value": 90.23999786376953,
+   "value": 89.58999633789062,
    "unit": "$/baril",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (BZ=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/BZ%3DF/",
    "previous_date": "2026-12-09",
@@ -585,13 +587,13 @@
   },
   "wti_future": {
    "label": "WTI · contrat à terme",
-   "value": 82.4000015258789,
+   "value": 81.37000274658203,
    "unit": "$/baril",
    "ref_date": "2026-12-10",
    "source": "Yahoo Finance (CL=F, contrat à terme)",
    "max_age_days": 7,
    "frequency": "daily",
-   "retrieved_at": "2026-12-10T10:50:53+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://finance.yahoo.com/quote/CL%3DF/",
    "previous_date": "2026-12-09",
@@ -605,7 +607,7 @@
    "source": "FMI via FRED (PCOPPUSDM)",
    "max_age_days": 80,
    "frequency": "monthly",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://fred.stlouisfed.org/series/PCOPPUSDM",
    "previous_date": "2026-09-01",
@@ -619,7 +621,7 @@
    "source": "Banque mondiale · Croissance réelle du PIB (NY.GDP.MKTP.KD.ZG)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=FRA",
    "previous_date": "2024-01-01",
@@ -633,7 +635,7 @@
    "source": "Banque mondiale · Croissance réelle du PIB (NY.GDP.MKTP.KD.ZG)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=USA",
    "previous_date": "2024-01-01",
@@ -647,7 +649,7 @@
    "source": "Banque mondiale · Croissance réelle du PIB (NY.GDP.MKTP.KD.ZG)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG?locations=DEU",
    "previous_date": "2024-01-01",
@@ -661,7 +663,7 @@
    "source": "Banque mondiale · Chômage · estimation OIT (SL.UEM.TOTL.ZS)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=FRA",
    "previous_date": "2024-01-01",
@@ -675,7 +677,7 @@
    "source": "Banque mondiale · Chômage · estimation OIT (SL.UEM.TOTL.ZS)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=USA",
    "previous_date": "2024-01-01",
@@ -689,7 +691,7 @@
    "source": "Banque mondiale · Chômage · estimation OIT (SL.UEM.TOTL.ZS)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:36+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=DEU",
    "previous_date": "2024-01-01",
@@ -703,7 +705,7 @@
    "source": "Banque mondiale · Solde courant / PIB (BN.CAB.XOKA.GD.ZS)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=FRA",
    "previous_date": "2024-01-01",
@@ -717,7 +719,7 @@
    "source": "Banque mondiale · Solde courant / PIB (BN.CAB.XOKA.GD.ZS)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS?locations=USA",
    "previous_date": "2024-01-01",
@@ -731,7 +733,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=WLD",
    "previous_date": "2024-01-01",
@@ -745,7 +747,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FRA",
    "previous_date": "2024-01-01",
@@ -759,7 +761,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=USA",
    "previous_date": "2024-01-01",
@@ -773,7 +775,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CHN",
    "previous_date": "2024-01-01",
@@ -787,7 +789,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IND",
    "previous_date": "2024-01-01",
@@ -801,7 +803,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DEU",
    "previous_date": "2024-01-01",
@@ -815,7 +817,7 @@
    "source": "Banque mondiale · Population (SP.POP.TOTL)",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": null,
    "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=JPN",
    "previous_date": "2024-01-01",
@@ -829,7 +831,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/FRA",
    "previous_date": "2024-01-01",
@@ -843,7 +845,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/USA",
    "previous_date": "2024-01-01",
@@ -857,7 +859,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO/DEU",
    "previous_date": "2024-01-01",
@@ -871,7 +873,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/FRA",
    "previous_date": "2024-01-01",
@@ -885,7 +887,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/USA",
    "previous_date": "2024-01-01",
@@ -899,7 +901,7 @@
    "source": "FMI · World Economic Outlook",
    "max_age_days": 1100,
    "frequency": "annual",
-   "retrieved_at": "2026-12-10T07:07:37+00:00",
+   "retrieved_at": "2026-12-10T22:28:28+00:00",
    "status": "Estimation ou donnée historique révisable du FMI",
    "source_url": "https://www.imf.org/external/datamapper/GGXCNL_NGDP@WEO/DEU",
    "previous_date": "2024-01-01",
@@ -908,259 +910,259 @@
  },
  "checks": {
   "ecb_deposit_rate": {
-   "at": "2026-12-10T10:50:51+00:00",
+   "at": "2026-12-10T22:28:22+00:00",
    "ok": false
   },
   "fed_target_upper": {
-   "at": "2026-12-10T10:50:52+00:00",
+   "at": "2026-12-10T22:28:23+00:00",
    "ok": true
   },
   "fed_target_lower": {
-   "at": "2026-12-10T10:50:52+00:00",
+   "at": "2026-12-10T22:28:23+00:00",
    "ok": true
   },
   "boe_rate": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:24+00:00",
    "ok": true
   },
   "boj_rate": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:24+00:00",
    "ok": true
   },
   "snb_rate": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:24+00:00",
    "ok": true
   },
   "us_10y": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "eurusd": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "brent": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "wti": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gold": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "copper": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "eurjpy": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "eurgbp": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "eurchf": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "usdjpy": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "wheat_price": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "cocoa_price": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_cac": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_sp500": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_nasdaq100": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_dax": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_ftse": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "index_nikkei": {
-   "at": "2026-12-10T10:51:11+00:00",
-   "ok": true
+   "at": "2026-12-10T22:28:28+00:00",
+   "ok": false
   },
   "index_stoxx": {
-   "at": "2026-12-10T10:51:11+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "us_cpi_yoy": {
-   "at": "2026-12-10T07:07:32+00:00",
-   "ok": false
+   "at": "2026-12-10T22:28:24+00:00",
+   "ok": true
   },
   "ez_hicp_yoy": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "us_unrate": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "brent_future": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "wti_future": {
-   "at": "2026-12-10T10:50:53+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "copper_imf": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_fra": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_usa": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_chn": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_deu": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_jpn": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_ind": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_gbr": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_ita": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_bra": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_can": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_kor": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "gdp_esp": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "growth_fra": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "growth_usa": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "growth_deu": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "unemployment_fra": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "unemployment_usa": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "unemployment_deu": {
-   "at": "2026-12-10T07:07:36+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "current_account_fra": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "current_account_usa": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_wld": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_fra": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_usa": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_chn": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_ind": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_deu": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "population_jpn": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "debt_fra": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "debt_usa": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "debt_deu": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "budget_fra": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "budget_usa": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   },
   "budget_deu": {
-   "at": "2026-12-10T07:07:37+00:00",
+   "at": "2026-12-10T22:28:28+00:00",
    "ok": true
   }
  }

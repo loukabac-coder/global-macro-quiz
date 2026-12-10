@@ -1,11 +1,32 @@
 {
- "updated_at": "2026-12-10T07:07:38+00:00",
- "checked_at": "2026-12-10T07:07:38+00:00",
+ "updated_at": "2026-12-10T22:28:29+00:00",
+ "checked_at": "2026-12-10T22:28:29+00:00",
  "failed": [
-  "Présidence du Conseil européen",
-  "Élections Canada · résultats officiels"
+  "Présidence du Conseil européen"
  ],
  "events": [
+  {
+   "id": "eurogroup-statement-on-the-draft-budgetary-plans-for-2027",
+   "title": "Eurogroup statement on the draft budgetary plans for 2027",
+   "context": "The Eurogroup issued a statement on the draft budgetary plans for 2027. The statement reiterated that economic activity in 2026 exceeded expectations, supported by sustained consumption, public investment, exports and strong labour markets. It also highlighted that prudent fiscal policies are necessary and that all member states need to ensure compliance with the Stability and Growth Pact.",
+   "topic": "Budget et financement public",
+   "date": "2026-12-10",
+   "published_at": null,
+   "source": "Consilium · service de presse",
+   "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/eurogroup-statement-on-the-draft-budgetary-plans-for-2027/",
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
+  },
+  {
+   "id": "methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply",
+   "title": "Methane regulation: Council greenlights updated import rules to safeguard security of supply",
+   "context": "Methane regulation: Councils greenlights updated import rules to safeguard security of supply.",
+   "topic": "Énergie et approvisionnement",
+   "date": "2026-12-10",
+   "published_at": null,
+   "source": "Consilium · service de presse",
+   "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
+  },
   {
    "id": "eu-india-council-greenlights-signature-of-historic-free-trade-agreement",
    "title": "EU-India: Council greenlights signature of historic free trade agreement",
@@ -19,36 +40,36 @@
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-serious-human-rights-violations-and-abuses",
-   "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against serious human rights violations and abuses",
-   "context": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2571of 16 November 2026 amending Decision (CFSP) 2020/1999 concerning restrictive measures against serious human rights violations and abuses.",
+   "title": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays en ce qui concerne des mesures restrictives en réaction aux graves violations des droits de l'homme et aux graves atteintes à ces droits",
+   "context": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2571 du Conseil du 16 novembre 2026 modifiant la décision (PESC) 2020/1999 concernant des mesures restrictives en réaction aux graves violations des droits de l'homme et aux graves atteintes à ces droits.",
    "topic": "Sanctions et mesures restrictives",
    "date": "2026-12-09",
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-serious-human-rights-violations-and-abuses/",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-establishing-restrictive-measures-against-hamas-and-the-palestinian-islamic-jihad-and-those-who-support-facilitate-or-enable-their-violent-action",
-   "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries establishing restrictive measures against Hamas and the Palestinian Islamic Jihad and those who support, facilitate or enable their violent actions",
-   "context": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2570 of 16 November 2026 amending Decision (CFSP) 2024/385 establishing restrictive measures against Hamas and the Palestinian Islamic Jihad and those who support, facilitate or enable their violent actions.",
+   "title": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays concernant des mesures restrictives à l'encontre du Hamas et du Jihad islamique palestinien et de ceux qui soutiennent, facilitent ou permettent leurs actions violentes",
+   "context": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2570 du Conseil du 16 novembre 2026 modifiant la décision (PESC) 2024/385 instituant des mesures restrictives à l'encontre du Hamas et du Jihad islamique palestinien et de ceux qui soutiennent, facilitent ou permettent leurs actions violentes.",
    "topic": "Sanctions et mesures restrictives",
    "date": "2026-12-09",
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-establishing-restrictive-measures-against-hamas-and-the-palestinian-islamic-jihad-and-those-who-support-facilitate-or-enable-their-violent-action/",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states",
-   "title": "Statement by the High Representative on behalf of the EU on the alignment of certain countries concerning restrictive measures against cyber-attacks threatening the Union or its Member States",
-   "context": "Statement by the High Representative on behalf of the European Union on the alignment of certain third countries with Council Decision (CFSP) 2026/2546 of 16 November 2026 amending Decision (CFSP) 2019/797 concerning restrictive measures against cyber-attacks threatening the Union or its Member States.",
+   "title": "Déclaration de la haute représentante, au nom de l'UE, relative à l'alignement de certains pays concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ou ses États membres",
+   "context": "Déclaration de la haute représentante, au nom de l'Union européenne, relative à l'alignement de certains pays tiers sur la décision (PESC) 2026/2546 du Conseil du 16 novembre 2026 modifiant la décision (PESC) 2019/797 concernant des mesures restrictives contre les cyberattaques qui menacent l'Union ou ses États membres.",
    "topic": "Sanctions et mesures restrictives",
    "date": "2026-12-09",
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/09/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities",
@@ -92,7 +113,7 @@
    "published_at": "2026-12-04T00:00:00+00:00",
    "source": "OMC · communiqués",
    "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "human-rights-council-renews-eu-sanctions-regime-for-five-years",
@@ -290,7 +311,7 @@
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "uk",
@@ -299,7 +320,7 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "de",
@@ -308,7 +329,7 @@
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "ca",
@@ -317,7 +338,7 @@
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "eu",
@@ -335,7 +356,7 @@
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "jp",
@@ -344,7 +365,7 @@
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "au",
@@ -353,7 +374,7 @@
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   },
   {
    "id": "es",
@@ -362,14 +383,14 @@
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-10T07:07:38+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   }
  ],
  "decisions": [
   {
    "id": "ecb",
    "date": "2026-10-29",
-   "retrieved_at": "2026-12-10T07:07:38+00:00",
+   "retrieved_at": "2026-12-10T22:28:29+00:00",
    "source": "Banque centrale européenne",
    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
    "movement": "unchanged"
@@ -377,7 +398,7 @@
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-10T07:07:38+00:00",
+   "retrieved_at": "2026-12-10T22:28:29+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -385,7 +406,7 @@
   {
    "id": "boe",
    "date": "2026-11-04",
-   "retrieved_at": "2026-12-10T07:07:38+00:00",
+   "retrieved_at": "2026-12-10T22:28:29+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
    "movement": "up"
@@ -393,17 +414,17 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-10T07:07:38+00:00",
+   "retrieved_at": "2026-12-10T22:28:29+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
   },
   {
    "id": "snb",
-   "date": "2026-09-24",
-   "retrieved_at": "2026-12-10T07:07:38+00:00",
+   "date": "2026-12-10",
+   "retrieved_at": "2026-12-10T22:28:29+00:00",
    "source": "Banque nationale suisse",
-   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20260924",
+   "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
   }
  ],
@@ -417,7 +438,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-09T02:55:57+00:00"
+   "retrieved_at": "2026-12-10T22:28:29+00:00"
   }
  ]
 }
