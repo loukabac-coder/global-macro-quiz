@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T01:25:24+00:00",
- "checked_at": "2026-12-15T01:25:24+00:00",
+ "updated_at": "2026-12-15T13:30:35+00:00",
+ "checked_at": "2026-12-15T13:30:35+00:00",
  "failed": [
   "Présidence du Conseil européen",
   "Banque centrale européenne"
@@ -15,7 +15,18 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
+  },
+  {
+   "id": "russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi",
+   "title": "Menaces hybrides russes: l'UE sanctionne huit personnes et trois entités pour manipulation de l'information et ingérence étrangères",
+   "context": "Le Conseil a imposé des mesures restrictives à huit individus et trois entités responsables d'activités hybrides russes, y compris des activités de manipulation de l'information et d'ingérence menées depuis l'étranger.",
+   "topic": "Sanctions et mesures restrictives",
+   "date": "2026-12-14",
+   "published_at": null,
+   "source": "Consilium · service de presse",
+   "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "prime-minister-carney-deepens-partnership-india-across-trade-security",
@@ -26,18 +37,18 @@
    "published_at": "2026-12-12T18:00:00-05:00",
    "source": "Cabinet du premier ministre du Canada",
    "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime",
-   "title": "Democratic Republic of the Congo: Council updates and renews the EU autonomous restrictive measures regime",
-   "context": "The Council has updated and renewed the EU autonomous restrictive measures regime in view of the situation in the Democratic Republic of the Congo (DRC) for a further year.",
+   "title": "République démocratique du Congo: le Conseil met à jour et renouvelle le régime autonome de mesures restrictives de l'UE",
+   "context": "Le Conseil a mis à jour et renouvelé pour une année supplémentaire le régime autonome de mesures restrictives de l'UE en raison de la situation en République démocratique du Congo (RDC).",
    "topic": "Sanctions et mesures restrictives",
    "date": "2026-12-11",
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "eurogroup-statement-on-the-draft-budgetary-plans-for-2027",
@@ -147,7 +158,7 @@
    "published_at": "2026-12-04T00:00:00+00:00",
    "source": "OMC · communiqués",
    "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "human-rights-council-renews-eu-sanctions-regime-for-five-years",
@@ -345,7 +356,7 @@
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "uk",
@@ -354,7 +365,7 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "de",
@@ -363,7 +374,7 @@
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "ca",
@@ -372,7 +383,7 @@
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "eu",
@@ -390,7 +401,7 @@
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "jp",
@@ -399,7 +410,7 @@
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "au",
@@ -408,7 +419,7 @@
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   },
   {
    "id": "es",
@@ -417,7 +428,7 @@
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
    "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   }
  ],
  "decisions": [
@@ -432,7 +443,7 @@
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-15T01:25:24+00:00",
+   "retrieved_at": "2026-12-15T13:30:35+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -440,7 +451,7 @@
   {
    "id": "boe",
    "date": "2026-11-04",
-   "retrieved_at": "2026-12-15T01:25:24+00:00",
+   "retrieved_at": "2026-12-15T13:30:35+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
    "movement": "up"
@@ -448,7 +459,7 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-15T01:25:24+00:00",
+   "retrieved_at": "2026-12-15T13:30:35+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
@@ -456,7 +467,7 @@
   {
    "id": "snb",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-15T01:25:24+00:00",
+   "retrieved_at": "2026-12-15T13:30:35+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
@@ -472,7 +483,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-15T01:25:24+00:00"
+   "retrieved_at": "2026-12-15T13:30:35+00:00"
   }
  ]
 }
