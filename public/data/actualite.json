@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-16T17:03:57+00:00",
- "checked_at": "2026-12-16T17:03:57+00:00",
+ "updated_at": "2026-12-16T23:33:52+00:00",
+ "checked_at": "2026-12-16T23:33:52+00:00",
  "failed": [
   "Présidence du Conseil européen",
   "Banque centrale européenne"
@@ -15,7 +15,7 @@
    "published_at": "2026-12-15T12:30:00-05:00",
    "source": "Cabinet du premier ministre du Canada",
    "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu",
@@ -366,8 +366,8 @@
    "name": "Emmanuel Macron",
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "uk",
@@ -375,8 +375,8 @@
    "name": "Andy Burnham",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "de",
@@ -384,8 +384,8 @@
    "name": "Friedrich Merz",
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "ca",
@@ -393,8 +393,8 @@
    "name": "Mark Carney",
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "eu",
@@ -411,8 +411,8 @@
    "name": "Donald J. Trump",
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "jp",
@@ -420,8 +420,8 @@
    "name": "TAKAICHI Sanae",
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "au",
@@ -429,8 +429,8 @@
    "name": "Anthony Albanese",
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   },
   {
    "id": "es",
@@ -438,8 +438,8 @@
    "name": "Pedro Sánchez Pérez-Castejón",
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
-   "date": "2026-12-16",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   }
  ],
  "decisions": [
@@ -454,7 +454,7 @@
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-16T17:03:57+00:00",
+   "retrieved_at": "2026-12-16T23:33:52+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -462,7 +462,7 @@
   {
    "id": "boe",
    "date": "2026-11-04",
-   "retrieved_at": "2026-12-16T17:03:57+00:00",
+   "retrieved_at": "2026-12-16T23:33:52+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
    "movement": "up"
@@ -470,7 +470,7 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-16T17:03:57+00:00",
+   "retrieved_at": "2026-12-16T23:33:52+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
@@ -478,7 +478,7 @@
   {
    "id": "snb",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-16T17:03:57+00:00",
+   "retrieved_at": "2026-12-16T23:33:52+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
@@ -494,7 +494,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-16T17:03:57+00:00"
+   "retrieved_at": "2026-12-16T23:33:52+00:00"
   }
  ]
 }
