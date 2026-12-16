@@ -1,21 +1,32 @@
 {
- "updated_at": "2026-12-15T13:30:35+00:00",
- "checked_at": "2026-12-15T13:30:35+00:00",
+ "updated_at": "2026-12-16T02:13:40+00:00",
+ "checked_at": "2026-12-16T02:13:40+00:00",
  "failed": [
   "Présidence du Conseil européen",
   "Banque centrale européenne"
  ],
  "events": [
   {
+   "id": "joint-statement-launch-negotiations-trade-agreement-between-canada-and",
+   "title": "Joint statement on the launch of negotiations for a trade agreement between Canada and Brazil",
+   "context": "“Reaffirming their commitment to deepening bilateral relations and strengthening economic ties, Canada and Brazil today announced the launch of negotiations towards a bilateral Trade Agreement. The Agreement will seek to expand market access, promote trade and investment flows, and create new opportunities for businesses, workers, and consumers in both countries. To this end, Canada and Brazil will instruct their officials to conduct the negotiations in a constructive and pragmatic manner, with a view to achieving mutually beneficial and balanced outcomes on an accelerated timeline, in line with shared ambitions. The Parties will work towards the inclusion of an accession clause in the Agreement, establishing a framework that would allow other MERCOSUR Member States to accede to the Agreement in the future, subject to mutually agreed term",
+   "topic": "Commerce et coopération internationale",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T12:30:00-05:00",
+   "source": "Cabinet du premier ministre du Canada",
+   "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
+  },
+  {
    "id": "council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu",
-   "title": "Council establishes new sanctions regime to combat human trafficking, migrant smuggling, drug trafficking and other actions originating outside the EU that pose a security threat to the EU",
-   "context": "The Council established a new sanctions framework targeting individuals and entities involved in criminal actions originating outside the EU which pose a serious threat to the values and security of the EU and its member states.",
+   "title": "Le Conseil met en place un nouveau régime de sanctions pour lutter contre la traite des êtres humains, le trafic de migrants, le trafic de drogue et d'autres actions ayant leur origine à l'extérieur de l'Union et qui constituent une menace pour la sécurité de l'UE",
+   "context": "Le Conseil a mis en place un nouveau cadre de sanctions visant les personnes et entités participant à des actions criminelles qui ont leur origine à l'extérieur de l'UE et constituent une menace grave pour les valeurs et la sécurité de l'Union et de ses États membres.",
    "topic": "Sanctions et mesures restrictives",
    "date": "2026-12-14",
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu/",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi",
@@ -26,7 +37,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/14/russian-hybrid-threats-eu-lists-eight-individuals-and-three-entities-over-information-manipulation-and-interference-fimi/",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "prime-minister-carney-deepens-partnership-india-across-trade-security",
@@ -48,7 +59,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime/",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "eurogroup-statement-on-the-draft-budgetary-plans-for-2027",
@@ -158,7 +169,7 @@
    "published_at": "2026-12-04T00:00:00+00:00",
    "source": "OMC · communiqués",
    "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "human-rights-council-renews-eu-sanctions-regime-for-five-years",
@@ -355,8 +366,8 @@
    "name": "Emmanuel Macron",
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "uk",
@@ -364,8 +375,8 @@
    "name": "Andy Burnham",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "de",
@@ -373,8 +384,8 @@
    "name": "Friedrich Merz",
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "ca",
@@ -382,8 +393,8 @@
    "name": "Mark Carney",
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "eu",
@@ -400,8 +411,8 @@
    "name": "Donald J. Trump",
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "jp",
@@ -409,8 +420,8 @@
    "name": "TAKAICHI Sanae",
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "au",
@@ -418,8 +429,8 @@
    "name": "Anthony Albanese",
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   },
   {
    "id": "es",
@@ -427,8 +438,8 @@
    "name": "Pedro Sánchez Pérez-Castejón",
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
-   "date": "2026-12-15",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "date": "2026-12-16",
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   }
  ],
  "decisions": [
@@ -443,7 +454,7 @@
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-15T13:30:35+00:00",
+   "retrieved_at": "2026-12-16T02:13:40+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -451,7 +462,7 @@
   {
    "id": "boe",
    "date": "2026-11-04",
-   "retrieved_at": "2026-12-15T13:30:35+00:00",
+   "retrieved_at": "2026-12-16T02:13:40+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026",
    "movement": "up"
@@ -459,7 +470,7 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-15T13:30:35+00:00",
+   "retrieved_at": "2026-12-16T02:13:40+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
@@ -467,7 +478,7 @@
   {
    "id": "snb",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-15T13:30:35+00:00",
+   "retrieved_at": "2026-12-16T02:13:40+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
@@ -483,7 +494,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-15T13:30:35+00:00"
+   "retrieved_at": "2026-12-16T02:13:40+00:00"
   }
  ]
 }
