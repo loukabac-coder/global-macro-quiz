@@ -1,9 +1,8 @@
 {
- "updated_at": "2026-12-17T12:52:48+00:00",
- "checked_at": "2026-12-17T12:52:48+00:00",
+ "updated_at": "2026-12-17T21:31:10+00:00",
+ "checked_at": "2026-12-17T21:31:10+00:00",
  "failed": [
-  "Présidence du Conseil européen",
-  "Banque centrale européenne"
+  "Présidence du Conseil européen"
  ],
  "events": [
   {
@@ -15,7 +14,18 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
+  },
+  {
+   "id": "prime-minister-carney-launches-economic-partnership-framework",
+   "title": "Prime Minister Carney launches Economic Partnership Framework with Singapore to expand trade and strengthen economic security",
+   "context": "Canada’s government is building our strength at home and diversifying our partnerships abroad. Singapore – a global financial, commercial, and innovation hub – is a key partner in our mission to unlock new opportunities for Canadian workers and businesses. To that end, the Prime Minister, Mark Carney, welcomed the Prime Minister of Singapore, Lawrence Wong, to Ottawa on December 16 and 17, 2026, for the first bilateral visit to Canada by a Singaporean Prime Minister since 1995. Prime Minister Carney and Prime Minister Wong announced the signing of a new Canada-Singapore Economic Partnership Framework , establishing a long-term roadmap for expanded cooperation between the two countries. Structured around six pillars spanning emerging technologies, energy security, food security, two-way investment, supply chain resilience, and public servi",
+   "topic": "Commerce et coopération internationale",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T10:00:00-05:00",
+   "source": "Cabinet du premier ministre du Canada",
+   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework",
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "joint-statement-launch-negotiations-trade-agreement-between-canada-and",
@@ -26,7 +36,7 @@
    "published_at": "2026-12-15T12:30:00-05:00",
    "source": "Cabinet du premier ministre du Canada",
    "url": "https://www.pm.gc.ca/en/news/statements/2026/12/15/joint-statement-launch-negotiations-trade-agreement-between-canada-and",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "council-establishes-new-sanctions-regime-to-combat-human-trafficking-migrant-smuggling-drug-trafficking-and-other-actions-originating-outside-the-eu-that-pose-a-security-threat-to-the-eu",
@@ -378,7 +388,7 @@
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "uk",
@@ -387,7 +397,7 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "de",
@@ -396,7 +406,7 @@
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "ca",
@@ -405,7 +415,7 @@
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "eu",
@@ -423,7 +433,7 @@
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "jp",
@@ -432,7 +442,7 @@
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "au",
@@ -441,7 +451,7 @@
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   },
   {
    "id": "es",
@@ -450,22 +460,22 @@
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   }
  ],
  "decisions": [
   {
    "id": "ecb",
-   "date": "2026-10-29",
-   "retrieved_at": "2026-12-14T07:12:00+00:00",
+   "date": "2026-12-17",
+   "retrieved_at": "2026-12-17T21:31:10+00:00",
    "source": "Banque centrale européenne",
-   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261029~9a493adf17.en.html",
-   "movement": "unchanged"
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "movement": "up"
   },
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-17T12:52:48+00:00",
+   "retrieved_at": "2026-12-17T21:31:10+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -473,7 +483,7 @@
   {
    "id": "boe",
    "date": "2026-12-16",
-   "retrieved_at": "2026-12-17T12:52:48+00:00",
+   "retrieved_at": "2026-12-17T21:31:10+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "movement": "unchanged"
@@ -481,7 +491,7 @@
   {
    "id": "boj",
    "date": "2026-10-30",
-   "retrieved_at": "2026-12-17T12:52:48+00:00",
+   "retrieved_at": "2026-12-17T21:31:10+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
    "movement": "unchanged"
@@ -489,7 +499,7 @@
   {
    "id": "snb",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-17T12:52:48+00:00",
+   "retrieved_at": "2026-12-17T21:31:10+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
@@ -505,7 +515,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-17T12:52:48+00:00"
+   "retrieved_at": "2026-12-17T21:31:10+00:00"
   }
  ]
 }
