@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-21T14:57:23+00:00",
- "checked_at": "2026-12-21T14:57:23+00:00",
+ "updated_at": "2026-12-21T18:09:37+00:00",
+ "checked_at": "2026-12-21T18:09:37+00:00",
  "refresh_failed": false,
  "source": "Estimations Yahoo Finance, taux de conversion Yahoo Finance ou BCE",
  "failed": [
+  "2330.TW",
+  "005930.KS",
+  "0700.HK",
+  "9988.HK",
+  "600519.SS",
+  "7203.T",
+  "8306.T",
+  "1398.HK",
   "ROG.SW"
  ],
  "items": [
@@ -12,84 +20,84 @@
    "name": "Apple",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 4939343552854,
+   "market_cap_usd": 4950750925455,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:54+00:00"
+   "retrieved_at": "2026-12-21T18:09:15+00:00"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet (Google)",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 3604600950073,
+   "market_cap_usd": 3566059140015,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:54+00:00"
+   "retrieved_at": "2026-12-21T18:09:15+00:00"
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 3435208976147,
+   "market_cap_usd": 3425109460339,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:54+00:00"
+   "retrieved_at": "2026-12-21T18:09:15+00:00"
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 3381359985352,
+   "market_cap_usd": 3407640014648,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:53+00:00"
+   "retrieved_at": "2026-12-21T18:09:14+00:00"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 2914140773467,
+   "market_cap_usd": 2901705730413,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:55+00:00"
+   "retrieved_at": "2026-12-21T18:09:15+00:00"
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 1883693005232,
+   "market_cap_usd": 1881155167705,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:55+00:00"
+   "retrieved_at": "2026-12-21T18:09:16+00:00"
   },
   {
    "ticker": "META",
    "name": "Meta",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 1868791311553,
+   "market_cap_usd": 1852175743409,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:55+00:00"
+   "retrieved_at": "2026-12-21T18:09:16+00:00"
   },
   {
    "ticker": "2330.TW",
@@ -113,55 +121,55 @@
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "SAR",
-   "retrieved_at": "2026-12-21T14:57:02+00:00"
+   "retrieved_at": "2026-12-21T18:09:21+00:00"
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 1554165123348,
+   "market_cap_usd": 1558453831943,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:55+00:00"
+   "retrieved_at": "2026-12-21T18:09:16+00:00"
   },
   {
    "ticker": "BRK-B",
    "name": "Berkshire Hathaway",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 1225805065562,
+   "market_cap_usd": 1223000684614,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:56+00:00"
+   "retrieved_at": "2026-12-21T18:09:16+00:00"
   },
   {
    "ticker": "LLY",
    "name": "Eli Lilly",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 1161518146201,
+   "market_cap_usd": 1159678809904,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:56+00:00"
+   "retrieved_at": "2026-12-21T18:09:17+00:00"
   },
   {
    "ticker": "WMT",
    "name": "Walmart",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 950891806564,
+   "market_cap_usd": 957659768796,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:57+00:00"
+   "retrieved_at": "2026-12-21T18:09:17+00:00"
   },
   {
    "ticker": "005930.KS",
@@ -180,108 +188,108 @@
    "name": "AMD",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 822534506653,
+   "market_cap_usd": 825571537837,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:57:00+00:00"
+   "retrieved_at": "2026-12-21T18:09:20+00:00"
   },
   {
    "ticker": "JPM",
    "name": "JPMorgan Chase",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 807557576881,
+   "market_cap_usd": 813121082044,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:56+00:00"
+   "retrieved_at": "2026-12-21T18:09:17+00:00"
   },
   {
    "ticker": "V",
    "name": "Visa",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 801723240458,
+   "market_cap_usd": 805880591244,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:57+00:00"
+   "retrieved_at": "2026-12-21T18:09:17+00:00"
   },
   {
    "ticker": "XOM",
    "name": "ExxonMobil",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 632238709003,
+   "market_cap_usd": 634155948532,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:58+00:00"
+   "retrieved_at": "2026-12-21T18:09:18+00:00"
   },
   {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 609675384743,
+   "market_cap_usd": 611408651074,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:59+00:00"
+   "retrieved_at": "2026-12-21T18:09:19+00:00"
   },
   {
    "ticker": "MA",
    "name": "Mastercard",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 572118752063,
+   "market_cap_usd": 574174768103,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:58+00:00"
+   "retrieved_at": "2026-12-21T18:09:18+00:00"
   },
   {
    "ticker": "ASML.AS",
    "name": "ASML",
    "country": "Pays-Bas",
    "region": "Europe",
-   "market_cap_usd": 539973182114,
+   "market_cap_usd": 534207304759,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:06+00:00"
+   "retrieved_at": "2026-12-21T18:09:24+00:00"
   },
   {
    "ticker": "PLTR",
    "name": "Palantir",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 499994807594,
+   "market_cap_usd": 502621187783,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:57:00+00:00"
+   "retrieved_at": "2026-12-21T18:09:19+00:00"
   },
   {
    "ticker": "COST",
    "name": "Costco",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 458626313208,
+   "market_cap_usd": 456340870208,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:59+00:00"
+   "retrieved_at": "2026-12-21T18:09:19+00:00"
   },
   {
    "ticker": "0700.HK",
@@ -300,12 +308,12 @@
    "name": "Oracle",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 383342186474,
+   "market_cap_usd": 381599792431,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:57+00:00"
+   "retrieved_at": "2026-12-21T18:09:18+00:00"
   },
   {
    "ticker": "1398.HK",
@@ -324,12 +332,12 @@
    "name": "Bank of America",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 321791235413,
+   "market_cap_usd": 324206324358,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:57:00+00:00"
+   "retrieved_at": "2026-12-21T18:09:19+00:00"
   },
   {
    "ticker": "600519.SS",
@@ -348,96 +356,96 @@
    "name": "Novartis",
    "country": "Suisse",
    "region": "Europe",
-   "market_cap_usd": 278156179606,
+   "market_cap_usd": 277266764757,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2026-12-21T14:57:09+00:00"
+   "retrieved_at": "2026-12-21T18:09:26+00:00"
   },
   {
    "ticker": "AZN.L",
    "name": "AstraZeneca",
    "country": "Royaume-Uni",
    "region": "Europe",
-   "market_cap_usd": 268235972156,
+   "market_cap_usd": 270933425516,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2026-12-21T14:57:13+00:00"
+   "retrieved_at": "2026-12-21T18:09:29+00:00"
   },
   {
    "ticker": "SHEL.L",
    "name": "Shell",
    "country": "Royaume-Uni",
    "region": "Europe",
-   "market_cap_usd": 265083580395,
+   "market_cap_usd": 266343115333,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2026-12-21T14:57:13+00:00"
+   "retrieved_at": "2026-12-21T18:09:29+00:00"
   },
   {
    "ticker": "MS",
    "name": "Morgan Stanley",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 263826163479,
+   "market_cap_usd": 262591369320,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:57:01+00:00"
+   "retrieved_at": "2026-12-21T18:09:20+00:00"
   },
   {
    "ticker": "HSBA.L",
    "name": "HSBC",
    "country": "Royaume-Uni",
    "region": "Europe",
-   "market_cap_usd": 259273426681,
+   "market_cap_usd": 260787030538,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2026-12-21T14:57:14+00:00"
-  },
-  {
-   "ticker": "OR.PA",
-   "name": "L'Oréal",
-   "country": "France",
-   "region": "Europe",
-   "market_cap_usd": 257367778724,
-   "price_date": "2026-12-21",
-   "fx_date": "2026-12-21",
-   "fx_source": "Yahoo Finance",
-   "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:09+00:00"
+   "retrieved_at": "2026-12-21T18:09:29+00:00"
   },
   {
    "ticker": "NFLX",
    "name": "Netflix",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 257261324089,
+   "market_cap_usd": 257220252058,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:56:59+00:00"
+   "retrieved_at": "2026-12-21T18:09:18+00:00"
+  },
+  {
+   "ticker": "OR.PA",
+   "name": "L'Oréal",
+   "country": "France",
+   "region": "Europe",
+   "market_cap_usd": 257213479927,
+   "price_date": "2026-12-21",
+   "fx_date": "2026-12-21",
+   "fx_source": "Yahoo Finance",
+   "currency": "EUR",
+   "retrieved_at": "2026-12-21T18:09:26+00:00"
   },
   {
    "ticker": "NESN.SW",
    "name": "Nestlé",
    "country": "Suisse",
    "region": "Europe",
-   "market_cap_usd": 252220423776,
+   "market_cap_usd": 252036943564,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2026-12-21T14:57:07+00:00"
+   "retrieved_at": "2026-12-21T18:09:24+00:00"
   },
   {
    "ticker": "7203.T",
@@ -456,48 +464,48 @@
    "name": "Banque Royale du Canada",
    "country": "Canada",
    "region": "Amérique",
-   "market_cap_usd": 246206467880,
+   "market_cap_usd": 247035691781,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CAD",
-   "retrieved_at": "2026-12-21T14:57:20+00:00"
+   "retrieved_at": "2026-12-21T18:09:35+00:00"
   },
   {
    "ticker": "GS",
    "name": "Goldman Sachs",
    "country": "États-Unis",
    "region": "Amérique",
-   "market_cap_usd": 237410498225,
+   "market_cap_usd": 236279839589,
    "price_date": "2026-12-21",
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2026-12-21T14:57:01+00:00"
+   "retrieved_at": "2026-12-21T18:09:20+00:00"
   },
   {
    "ticker": "SAP.DE",
    "name": "SAP",
    "country": "Allemagne",
    "region": "Europe",
-   "market_cap_usd": 234503011317,
+   "market_cap_usd": 234842155600,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:06+00:00"
+   "retrieved_at": "2026-12-21T18:09:24+00:00"
   },
   {
    "ticker": "SHOP.TO",
    "name": "Shopify",
    "country": "Canada",
    "region": "Amérique",
-   "market_cap_usd": 214825247321,
+   "market_cap_usd": 220507272191,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CAD",
-   "retrieved_at": "2026-12-21T14:57:21+00:00"
+   "retrieved_at": "2026-12-21T18:09:35+00:00"
   },
   {
    "ticker": "9988.HK",
@@ -528,72 +536,72 @@
    "name": "Siemens",
    "country": "Allemagne",
    "region": "Europe",
-   "market_cap_usd": 211676598948,
+   "market_cap_usd": 210923622074,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:15+00:00"
+   "retrieved_at": "2026-12-21T18:09:30+00:00"
   },
   {
    "ticker": "ITX.MC",
    "name": "Inditex",
    "country": "Espagne",
    "region": "Europe",
-   "market_cap_usd": 198406944912,
+   "market_cap_usd": 196446219330,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:16+00:00"
+   "retrieved_at": "2026-12-21T18:09:31+00:00"
   },
   {
    "ticker": "MC.PA",
    "name": "LVMH",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 194800526163,
+   "market_cap_usd": 194131211647,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:09+00:00"
+   "retrieved_at": "2026-12-21T18:09:26+00:00"
   },
   {
    "ticker": "BHP.AX",
    "name": "BHP",
    "country": "Australie",
    "region": "Océanie",
-   "market_cap_usd": 190408747111,
+   "market_cap_usd": 190445826595,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "AUD",
-   "retrieved_at": "2026-12-21T14:57:21+00:00"
+   "retrieved_at": "2026-12-21T18:09:36+00:00"
   },
   {
    "ticker": "ALV.DE",
    "name": "Allianz",
    "country": "Allemagne",
    "region": "Europe",
-   "market_cap_usd": 185939340986,
+   "market_cap_usd": 186519147622,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:15+00:00"
+   "retrieved_at": "2026-12-21T18:09:31+00:00"
   },
   {
    "ticker": "TTE.PA",
    "name": "TotalEnergies",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 181156870504,
+   "market_cap_usd": 181853842183,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:10+00:00"
+   "retrieved_at": "2026-12-21T18:09:27+00:00"
   },
   {
    "ticker": "RELIANCE.NS",
@@ -605,79 +613,91 @@
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "INR",
-   "retrieved_at": "2026-12-21T14:57:05+00:00"
+   "retrieved_at": "2026-12-21T18:09:23+00:00"
   },
   {
    "ticker": "AIR.PA",
    "name": "Airbus",
    "country": "Pays-Bas",
    "region": "Europe",
-   "market_cap_usd": 174340233257,
+   "market_cap_usd": 174994127685,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:11+00:00"
+   "retrieved_at": "2026-12-21T18:09:27+00:00"
   },
   {
    "ticker": "CBA.AX",
    "name": "Commonwealth Bank",
    "country": "Australie",
    "region": "Océanie",
-   "market_cap_usd": 172910959045,
+   "market_cap_usd": 172944631076,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "AUD",
-   "retrieved_at": "2026-12-21T14:57:22+00:00"
+   "retrieved_at": "2026-12-21T18:09:36+00:00"
   },
   {
    "ticker": "NOVO-B.CO",
    "name": "Novo Nordisk",
    "country": "Danemark",
    "region": "Europe",
-   "market_cap_usd": 169281465306,
+   "market_cap_usd": 169859057809,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "DKK",
-   "retrieved_at": "2026-12-21T14:57:07+00:00"
+   "retrieved_at": "2026-12-21T18:09:25+00:00"
   },
   {
    "ticker": "IBE.MC",
    "name": "Iberdrola",
    "country": "Espagne",
    "region": "Europe",
-   "market_cap_usd": 166789689236,
+   "market_cap_usd": 166699377123,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:17+00:00"
+   "retrieved_at": "2026-12-21T18:09:32+00:00"
   },
   {
    "ticker": "SAN.MC",
    "name": "Banco Santander",
    "country": "Espagne",
    "region": "Europe",
-   "market_cap_usd": 159670788828,
+   "market_cap_usd": 160767613420,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:16+00:00"
+   "retrieved_at": "2026-12-21T18:09:31+00:00"
+  },
+  {
+   "ticker": "DTE.DE",
+   "name": "Deutsche Telekom",
+   "country": "Allemagne",
+   "region": "Europe",
+   "market_cap_usd": 145688967973,
+   "price_date": "2026-12-21",
+   "fx_date": "2026-12-21",
+   "fx_source": "Yahoo Finance",
+   "currency": "EUR",
+   "retrieved_at": "2026-12-21T18:09:31+00:00"
   },
   {
    "ticker": "SU.PA",
    "name": "Schneider Electric",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 146714448230,
+   "market_cap_usd": 145536018263,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:11+00:00"
+   "retrieved_at": "2026-12-21T18:09:28+00:00"
   },
   {
    "ticker": "HDFCBANK.NS",
@@ -689,247 +709,235 @@
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "INR",
-   "retrieved_at": "2026-12-21T14:57:05+00:00"
-  },
-  {
-   "ticker": "DTE.DE",
-   "name": "Deutsche Telekom",
-   "country": "Allemagne",
-   "region": "Europe",
-   "market_cap_usd": 144929137550,
-   "price_date": "2026-12-21",
-   "fx_date": "2026-12-21",
-   "fx_source": "Yahoo Finance",
-   "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:15+00:00"
+   "retrieved_at": "2026-12-21T18:09:23+00:00"
   },
   {
    "ticker": "ABBN.SW",
    "name": "ABB",
    "country": "Suisse",
    "region": "Europe",
-   "market_cap_usd": 144637684089,
+   "market_cap_usd": 144114395923,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2026-12-21T14:57:18+00:00"
+   "retrieved_at": "2026-12-21T18:09:33+00:00"
   },
   {
    "ticker": "SAF.PA",
    "name": "Safran",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 142206199595,
+   "market_cap_usd": 142080147243,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:12+00:00"
+   "retrieved_at": "2026-12-21T18:09:29+00:00"
   },
   {
    "ticker": "ULVR.L",
    "name": "Unilever",
    "country": "Royaume-Uni",
    "region": "Europe",
-   "market_cap_usd": 137607677122,
+   "market_cap_usd": 137923550761,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2026-12-21T14:57:14+00:00"
+   "retrieved_at": "2026-12-21T18:09:30+00:00"
   },
   {
    "ticker": "RMS.PA",
    "name": "Hermès",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 132890824204,
+   "market_cap_usd": 132369957850,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:10+00:00"
+   "retrieved_at": "2026-12-21T18:09:26+00:00"
   },
   {
    "ticker": "UBSG.SW",
    "name": "UBS",
    "country": "Suisse",
    "region": "Europe",
-   "market_cap_usd": 130946075067,
+   "market_cap_usd": 131333481958,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2026-12-21T14:57:18+00:00"
+   "retrieved_at": "2026-12-21T18:09:33+00:00"
   },
   {
    "ticker": "UCG.MI",
    "name": "UniCredit",
    "country": "Italie",
    "region": "Europe",
-   "market_cap_usd": 128306760492,
+   "market_cap_usd": 128522248148,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:17+00:00"
+   "retrieved_at": "2026-12-21T18:09:32+00:00"
   },
   {
    "ticker": "SAN.PA",
    "name": "Sanofi",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 124596280489,
+   "market_cap_usd": 125423189371,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:11+00:00"
+   "retrieved_at": "2026-12-21T18:09:27+00:00"
   },
   {
    "ticker": "AI.PA",
    "name": "Air Liquide",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 123333259282,
+   "market_cap_usd": 123515528437,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:12+00:00"
+   "retrieved_at": "2026-12-21T18:09:28+00:00"
   },
   {
    "ticker": "CFR.SW",
    "name": "Richemont",
    "country": "Suisse",
    "region": "Europe",
-   "market_cap_usd": 114186926359,
+   "market_cap_usd": 112679054168,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2026-12-21T14:57:19+00:00"
+   "retrieved_at": "2026-12-21T18:09:34+00:00"
   },
   {
    "ticker": "BP.L",
    "name": "BP",
    "country": "Royaume-Uni",
    "region": "Europe",
-   "market_cap_usd": 109491705498,
+   "market_cap_usd": 110057766810,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2026-12-21T14:57:14+00:00"
+   "retrieved_at": "2026-12-21T18:09:30+00:00"
   },
   {
    "ticker": "BNP.PA",
    "name": "BNP Paribas",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 108883351788,
+   "market_cap_usd": 109377182989,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:12+00:00"
+   "retrieved_at": "2026-12-21T18:09:28+00:00"
   },
   {
    "ticker": "ENEL.MI",
    "name": "Enel",
    "country": "Italie",
    "region": "Europe",
-   "market_cap_usd": 105204331273,
+   "market_cap_usd": 105490639427,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:18+00:00"
+   "retrieved_at": "2026-12-21T18:09:32+00:00"
   },
   {
    "ticker": "ISP.MI",
    "name": "Intesa Sanpaolo",
    "country": "Italie",
    "region": "Europe",
-   "market_cap_usd": 104838137109,
+   "market_cap_usd": 104795533933,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:17+00:00"
+   "retrieved_at": "2026-12-21T18:09:32+00:00"
   },
   {
    "ticker": "CS.PA",
    "name": "AXA",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 102711193110,
+   "market_cap_usd": 102763859293,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:20+00:00"
+   "retrieved_at": "2026-12-21T18:09:35+00:00"
   },
   {
    "ticker": "PETR4.SA",
    "name": "Petrobras",
    "country": "Brésil",
    "region": "Amérique",
-   "market_cap_usd": 98694660330,
+   "market_cap_usd": 99275754173,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "BRL",
-   "retrieved_at": "2026-12-21T14:57:23+00:00"
+   "retrieved_at": "2026-12-21T18:09:37+00:00"
   },
   {
    "ticker": "EL.PA",
    "name": "EssilorLuxottica",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 76650393223,
+   "market_cap_usd": 76633583229,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:19+00:00"
+   "retrieved_at": "2026-12-21T18:09:34+00:00"
   },
   {
    "ticker": "DG.PA",
    "name": "Vinci",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 66878154466,
+   "market_cap_usd": 66491717785,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:19+00:00"
+   "retrieved_at": "2026-12-21T18:09:34+00:00"
   },
   {
    "ticker": "VALE3.SA",
    "name": "Vale",
    "country": "Brésil",
    "region": "Amérique",
-   "market_cap_usd": 40919650034,
+   "market_cap_usd": 41598704004,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "BRL",
-   "retrieved_at": "2026-12-21T14:57:22+00:00"
+   "retrieved_at": "2026-12-21T18:09:36+00:00"
   },
   {
    "ticker": "DSY.PA",
    "name": "Dassault Systèmes",
    "country": "France",
    "region": "Europe",
-   "market_cap_usd": 33376437690,
+   "market_cap_usd": 33245409781,
    "price_date": "2026-12-21",
    "fx_date": "2026-12-21",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2026-12-21T14:57:20+00:00"
+   "retrieved_at": "2026-12-21T18:09:34+00:00"
   }
  ],
  "previous_items": [
