@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T22:12:37+00:00",
- "checked_at": "2026-12-24T22:12:37+00:00",
+ "updated_at": "2026-12-25T13:34:27+00:00",
+ "checked_at": "2026-12-25T13:34:27+00:00",
  "failed": [
   "Présidence du Conseil européen"
  ],
@@ -14,7 +14,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-against-cyber-attacks-threatening-the-union-or-its-member-states/",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities",
@@ -25,7 +25,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russia-s-destabilising-activities/",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo",
@@ -36,7 +36,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-the-situation-in-the-democratic-republic-of-the-congo/",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "guatemala-council-upholds-restrictive-measures-for-another-year",
@@ -47,7 +47,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu",
@@ -58,7 +58,7 @@
    "published_at": null,
    "source": "Consilium · service de presse",
    "url": "https://www.consilium.europa.eu/fr/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "prime-minister-carney-launches-economic-partnership-framework",
@@ -69,7 +69,7 @@
    "published_at": "2026-12-17T10:00:00-05:00",
    "source": "Cabinet du premier ministre du Canada",
    "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/17/prime-minister-carney-launches-economic-partnership-framework",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "joint-statement-launch-negotiations-trade-agreement-between-canada-and",
@@ -409,8 +409,8 @@
    "name": "Emmanuel Macron",
    "source": "Élysée",
    "url": "https://www.elysee.fr/la-presidence/les-presidents-de-la-republique",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "uk",
@@ -418,8 +418,8 @@
    "name": "Andy Burnham",
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/ministers/prime-minister",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "de",
@@ -427,8 +427,8 @@
    "name": "Friedrich Merz",
    "source": "Gouvernement fédéral allemand",
    "url": "https://www.bundesregierung.de/breg-en/federal-government/federal-cabinet",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "ca",
@@ -436,8 +436,8 @@
    "name": "Mark Carney",
    "source": "Gouvernement du Canada",
    "url": "https://www.pm.gc.ca/en",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "eu",
@@ -454,8 +454,8 @@
    "name": "Donald J. Trump",
    "source": "Maison-Blanche",
    "url": "https://www.whitehouse.gov/administration/",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "jp",
@@ -463,8 +463,8 @@
    "name": "TAKAICHI Sanae",
    "source": "Bureau du Premier ministre du Japon",
    "url": "https://japan.kantei.go.jp/105/meibo/index.html",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "au",
@@ -472,8 +472,8 @@
    "name": "Anthony Albanese",
    "source": "Gouvernement australien",
    "url": "https://www.pm.gov.au/about-prime-minister",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   },
   {
    "id": "es",
@@ -481,15 +481,15 @@
    "name": "Pedro Sánchez Pérez-Castejón",
    "source": "La Moncloa",
    "url": "https://www.lamoncloa.gob.es/presidente/biografia/Paginas/index.aspx",
-   "date": "2026-12-24",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "date": "2026-12-25",
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   }
  ],
  "decisions": [
   {
    "id": "ecb",
    "date": "2026-12-17",
-   "retrieved_at": "2026-12-24T22:12:37+00:00",
+   "retrieved_at": "2026-12-25T13:34:27+00:00",
    "source": "Banque centrale européenne",
    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "movement": "up"
@@ -497,7 +497,7 @@
   {
    "id": "fed",
    "date": "2026-12-09",
-   "retrieved_at": "2026-12-24T22:12:37+00:00",
+   "retrieved_at": "2026-12-25T13:34:27+00:00",
    "source": "Réserve fédérale",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "movement": "up"
@@ -505,7 +505,7 @@
   {
    "id": "boe",
    "date": "2026-12-16",
-   "retrieved_at": "2026-12-24T22:12:37+00:00",
+   "retrieved_at": "2026-12-25T13:34:27+00:00",
    "source": "Banque d’Angleterre",
    "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
    "movement": "unchanged"
@@ -513,7 +513,7 @@
   {
    "id": "boj",
    "date": "2026-12-18",
-   "retrieved_at": "2026-12-24T22:12:37+00:00",
+   "retrieved_at": "2026-12-25T13:34:27+00:00",
    "source": "Banque du Japon",
    "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
    "movement": "up"
@@ -521,7 +521,7 @@
   {
    "id": "snb",
    "date": "2026-12-10",
-   "retrieved_at": "2026-12-24T22:12:37+00:00",
+   "retrieved_at": "2026-12-25T13:34:27+00:00",
    "source": "Banque nationale suisse",
    "url": "https://www.snb.ch/en/publications/communication/press-releases-restricted/pre_20261210",
    "movement": "unchanged"
@@ -537,7 +537,7 @@
    "total": 343,
    "source": "Élections Canada",
    "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/table7E.html",
-   "retrieved_at": "2026-12-24T22:12:37+00:00"
+   "retrieved_at": "2026-12-25T13:34:27+00:00"
   }
  ]
 }
