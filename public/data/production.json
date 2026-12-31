@@ -1,50 +1,50 @@
 {
-  "updated_at": "2026-12-30T22:58:14+00:00",
-  "checked_at": "2026-12-30T22:58:14+00:00",
+  "updated_at": "2026-12-31T14:21:20+00:00",
+  "checked_at": "2026-12-31T14:21:20+00:00",
   "failed": [],
   "checks": {
     "oil_production": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "oil_reserves": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "oil_exports": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "wheat_production": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "cocoa_production": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "wheat_exports": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "cocoa_exports": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "copper_production": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "copper_reserves": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "gold_production": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     },
     "gold_reserves": {
-      "at": "2026-12-30T22:58:14+00:00",
+      "at": "2026-12-31T14:21:20+00:00",
       "ok": true
     }
   },
@@ -107,247 +107,247 @@
         "year": 2024,
         "leader": "États-Unis"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "wheat_production": {
-      "year": 2024,
+      "year": 2025,
       "source": "FAOSTAT · QCL",
       "url": "https://www.fao.org/faostat/fr/#data/QCL",
       "rows": [
         {
-          "name": "Chine",
-          "value": 140105000.0
-        },
-        {
           "name": "Chine continentale",
-          "value": 140100000.0
+          "value": 140070000.0
         },
         {
           "name": "Inde",
-          "value": 113292368.0
+          "value": 117944513.01
         },
         {
           "name": "Russian Federation",
-          "value": 82588000.0
+          "value": 91069992.74
         },
         {
           "name": "United States of America",
-          "value": 53650020.0
+          "value": 54010250.0
         },
         {
           "name": "Canada",
-          "value": 35938839.0
+          "value": 39954807.0
         },
         {
           "name": "Australie",
-          "value": 34110000.0
-        },
-        {
-          "name": "Pakistan",
-          "value": 31814444.0
+          "value": 35985000.0
         },
         {
           "name": "France",
-          "value": 26606940.0
+          "value": 34263790.0
+        },
+        {
+          "name": "Pakistan",
+          "value": 28389053.0
+        },
+        {
+          "name": "Argentina",
+          "value": 27886449.0
         },
         {
           "name": "Ukraine",
-          "value": 22441110.0
+          "value": 23343890.0
         },
         {
-          "name": "Turquie",
-          "value": 20800000.0
+          "name": "Allemagne",
+          "value": 23152000.0
         },
         {
           "name": "Kazakhstan",
-          "value": 18576694.15
+          "value": 19325827.64
         }
       ],
       "previous": {
-        "year": 2023,
-        "leader": "Chine"
+        "year": 2024,
+        "leader": "Chine continentale"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "cocoa_production": {
-      "year": 2024,
+      "year": 2025,
       "source": "FAOSTAT · QCL",
       "url": "https://www.fao.org/faostat/fr/#data/QCL",
       "rows": [
         {
           "name": "Côte d'Ivoire",
-          "value": 1890442.0
-        },
-        {
-          "name": "Indonésie",
-          "value": 632702.0
+          "value": 1840311.0
         },
         {
           "name": "Ghana",
-          "value": 530000.0
+          "value": 622333.33
+        },
+        {
+          "name": "Indonésie",
+          "value": 507542.0
         },
         {
           "name": "Ecuador",
-          "value": 403698.83
+          "value": 501244.03
         },
         {
           "name": "Nigeria",
-          "value": 350000.0
-        },
-        {
-          "name": "Cameroon",
-          "value": 320000.0
+          "value": 459030.18
         },
         {
           "name": "Brésil",
-          "value": 297509.0
+          "value": 314364.0
+        },
+        {
+          "name": "Cameroon",
+          "value": 304911.11
         },
         {
           "name": "Pérou",
-          "value": 157252.5
-        },
-        {
-          "name": "Sierra Leone",
-          "value": 93749.6
-        },
-        {
-          "name": "Colombia",
-          "value": 67678.0
+          "value": 176277.64
         },
         {
           "name": "Dominican Republic",
-          "value": 57461.0
+          "value": 85708.2
+        },
+        {
+          "name": "Guinea",
+          "value": 78332.53
+        },
+        {
+          "name": "Colombia",
+          "value": 64439.0
         },
         {
           "name": "Uganda",
-          "value": 55000.0
+          "value": 55761.52
         }
       ],
       "previous": {
-        "year": 2023,
+        "year": 2024,
         "leader": "Côte d'Ivoire"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "wheat_exports": {
-      "year": 2024,
+      "year": 2025,
       "source": "FAOSTAT · TCL",
       "url": "https://www.fao.org/faostat/fr/#data/TCL",
       "rows": [
         {
-          "name": "Russian Federation",
-          "value": 32685820.0
-        },
-        {
           "name": "Canada",
-          "value": 25549815.16
-        },
-        {
-          "name": "United States of America",
-          "value": 21803348.98
-        },
-        {
-          "name": "Ukraine",
-          "value": 20664820.37
+          "value": 29913904.0
         },
         {
           "name": "Australie",
-          "value": 19678652.13
+          "value": 24771179.55
+        },
+        {
+          "name": "United States of America",
+          "value": 23909562.48
+        },
+        {
+          "name": "Russian Federation",
+          "value": 21140929.02
         },
         {
           "name": "France",
-          "value": 15065615.0
+          "value": 14403318.29
         },
         {
-          "name": "Romania",
-          "value": 7458727.07
-        },
-        {
-          "name": "Allemagne",
-          "value": 7018940.9
+          "name": "Ukraine",
+          "value": 13618896.0
         },
         {
           "name": "Argentina",
-          "value": 6681031.0
+          "value": 11152321.36
+        },
+        {
+          "name": "Romania",
+          "value": 8488793.78
         },
         {
           "name": "Kazakhstan",
-          "value": 5906689.14
-        },
-        {
-          "name": "Poland",
-          "value": 5043110.1
+          "value": 8199387.26
         },
         {
           "name": "Bulgaria",
-          "value": 4979213.55
+          "value": 5733084.89
+        },
+        {
+          "name": "Allemagne",
+          "value": 5078032.23
+        },
+        {
+          "name": "Poland",
+          "value": 3894284.28
         }
       ],
       "previous": {
-        "year": 2023,
+        "year": 2024,
         "leader": "Russian Federation"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "cocoa_exports": {
-      "year": 2024,
+      "year": 2025,
       "source": "FAOSTAT · TCL",
       "url": "https://www.fao.org/faostat/fr/#data/TCL",
       "rows": [
         {
           "name": "Côte d'Ivoire",
-          "value": 1059795.49
+          "value": 1097428.17
         },
         {
           "name": "Ecuador",
-          "value": 398427.28
-        },
-        {
-          "name": "Nigeria",
-          "value": 377181.71
+          "value": 549448.09
         },
         {
           "name": "Ghana",
-          "value": 320152.32
+          "value": 365048.26
         },
         {
-          "name": "Cameroon",
-          "value": 238868.82
-        },
-        {
-          "name": "Netherlands (Kingdom of the)",
-          "value": 215646.0
+          "name": "Nigeria",
+          "value": 303258.43
         },
         {
           "name": "Belgium",
-          "value": 198519.96
+          "value": 247173.02
         },
         {
-          "name": "United States of America",
-          "value": 157404.07
+          "name": "Cameroon",
+          "value": 233283.38
         },
         {
           "name": "Malaysia",
-          "value": 114270.04
+          "value": 185875.63
+        },
+        {
+          "name": "Netherlands (Kingdom of the)",
+          "value": 131642.02
         },
         {
           "name": "Pérou",
-          "value": 102770.55
+          "value": 119795.26
         },
         {
-          "name": "Guinea",
-          "value": 70909.89
+          "name": "Democratic Republic of the Congo",
+          "value": 92235.56
         },
         {
           "name": "Dominican Republic",
-          "value": 61804.94
+          "value": 77058.68
+        },
+        {
+          "name": "Uganda",
+          "value": 76662.42
         }
       ],
       "previous": {
-        "year": 2023,
+        "year": 2024,
         "leader": "Côte d'Ivoire"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "copper_production": {
       "year": 2025,
@@ -407,7 +407,7 @@
         "year": 2024,
         "leader": "Chile"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "copper_reserves": {
       "year": 2025,
@@ -463,7 +463,7 @@
           "value": 20000.0
         }
       ],
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "gold_production": {
       "year": 2025,
@@ -523,7 +523,7 @@
         "year": 2024,
         "leader": "Chine"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "gold_reserves": {
       "year": 2025,
@@ -579,7 +579,7 @@
           "value": 1400.0
         }
       ],
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "oil_reserves": {
       "year": 2025,
@@ -639,7 +639,7 @@
         "year": 2024,
         "leader": "Venezuela"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     },
     "oil_exports": {
       "year": 2025,
@@ -699,7 +699,7 @@
         "year": 2024,
         "leader": "Arabie saoudite"
       },
-      "retrieved_at": "2026-12-30T22:58:14+00:00"
+      "retrieved_at": "2026-12-31T14:21:20+00:00"
     }
   },
   "providers": {
@@ -709,14 +709,14 @@
       "file_modified_at": "2026-12-18T19:46:46+00:00"
     },
     "fao_production": {
-      "etag": "\"2e30f9a2b5fe4c289e7b2fc1e1fb3636-5\"",
+      "etag": "\"94d1f4a71a89953c8b4ecead42eed584-5\"",
       "url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
-      "file_modified_at": "2025-12-31T11:33:28+00:00"
+      "file_modified_at": "2026-12-31T10:26:17+00:00"
     },
     "fao_exports": {
-      "etag": "\"ac503f746366661ec1cf112d32edd112-33\"",
+      "etag": "\"26be1734ca43992dd78c708ad583a52e-38\"",
       "url": "https://bulks-faostat.fao.org/production/Trade_CropsLivestock_E_All_Data_(Normalized).zip",
-      "file_modified_at": "2026-07-24T09:02:00+00:00"
+      "file_modified_at": "2026-12-31T11:06:23+00:00"
     },
     "copper": {
       "etag": "\"22922-64a1c501ecf00\"",
