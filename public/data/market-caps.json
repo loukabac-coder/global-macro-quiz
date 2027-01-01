@@ -1,6 +1,6 @@
 {
- "updated_at": "2027-01-01T22:52:00+00:00",
- "checked_at": "2027-01-01T22:52:00+00:00",
+ "updated_at": "2027-01-01T22:53:00+00:00",
+ "checked_at": "2027-01-01T22:53:00+00:00",
  "refresh_failed": false,
  "source": "Estimations Yahoo Finance, taux de conversion Yahoo Finance ou BCE",
  "failed": [
@@ -19,7 +19,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:35+00:00"
+   "retrieved_at": "2027-01-01T22:52:35+00:00"
   },
   {
    "ticker": "GOOGL",
@@ -31,7 +31,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:35+00:00"
+   "retrieved_at": "2027-01-01T22:52:35+00:00"
   },
   {
    "ticker": "MSFT",
@@ -43,7 +43,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:35+00:00"
+   "retrieved_at": "2027-01-01T22:52:35+00:00"
   },
   {
    "ticker": "NVDA",
@@ -55,7 +55,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:34+00:00"
+   "retrieved_at": "2027-01-01T22:52:34+00:00"
   },
   {
    "ticker": "AMZN",
@@ -67,7 +67,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:35+00:00"
+   "retrieved_at": "2027-01-01T22:52:36+00:00"
   },
   {
    "ticker": "AVGO",
@@ -79,7 +79,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:36+00:00"
+   "retrieved_at": "2027-01-01T22:52:36+00:00"
   },
   {
    "ticker": "META",
@@ -91,7 +91,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:36+00:00"
+   "retrieved_at": "2027-01-01T22:52:36+00:00"
   },
   {
    "ticker": "2222.SR",
@@ -103,7 +103,7 @@
    "fx_date": "2026-12-31",
    "fx_source": "Yahoo Finance",
    "currency": "SAR",
-   "retrieved_at": "2027-01-01T22:51:42+00:00"
+   "retrieved_at": "2027-01-01T22:52:42+00:00"
   },
   {
    "ticker": "2330.TW",
@@ -115,7 +115,7 @@
    "fx_date": "2026-12-31",
    "fx_source": "Yahoo Finance",
    "currency": "TWD",
-   "retrieved_at": "2027-01-01T22:51:42+00:00"
+   "retrieved_at": "2027-01-01T22:52:42+00:00"
   },
   {
    "ticker": "TSLA",
@@ -127,7 +127,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:36+00:00"
+   "retrieved_at": "2027-01-01T22:52:36+00:00"
   },
   {
    "ticker": "BRK-B",
@@ -139,7 +139,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:36+00:00"
+   "retrieved_at": "2027-01-01T22:52:37+00:00"
   },
   {
    "ticker": "LLY",
@@ -151,7 +151,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:37+00:00"
+   "retrieved_at": "2027-01-01T22:52:37+00:00"
   },
   {
    "ticker": "WMT",
@@ -163,7 +163,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:38+00:00"
+   "retrieved_at": "2027-01-01T22:52:38+00:00"
   },
   {
    "ticker": "005930.KS",
@@ -175,7 +175,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "KRW",
-   "retrieved_at": "2027-01-01T22:51:43+00:00"
+   "retrieved_at": "2027-01-01T22:52:43+00:00"
   },
   {
    "ticker": "JPM",
@@ -187,7 +187,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:37+00:00"
+   "retrieved_at": "2027-01-01T22:52:37+00:00"
   },
   {
    "ticker": "V",
@@ -199,7 +199,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:38+00:00"
+   "retrieved_at": "2027-01-01T22:52:38+00:00"
   },
   {
    "ticker": "AMD",
@@ -211,7 +211,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:41+00:00"
+   "retrieved_at": "2027-01-01T22:52:41+00:00"
   },
   {
    "ticker": "XOM",
@@ -223,7 +223,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:39+00:00"
+   "retrieved_at": "2027-01-01T22:52:39+00:00"
   },
   {
    "ticker": "JNJ",
@@ -235,7 +235,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:40+00:00"
+   "retrieved_at": "2027-01-01T22:52:40+00:00"
   },
   {
    "ticker": "MA",
@@ -247,7 +247,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:39+00:00"
+   "retrieved_at": "2027-01-01T22:52:39+00:00"
   },
   {
    "ticker": "ASML.AS",
@@ -259,7 +259,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:46+00:00"
+   "retrieved_at": "2027-01-01T22:52:46+00:00"
   },
   {
    "ticker": "PLTR",
@@ -271,7 +271,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:40+00:00"
+   "retrieved_at": "2027-01-01T22:52:40+00:00"
   },
   {
    "ticker": "COST",
@@ -283,7 +283,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:39+00:00"
+   "retrieved_at": "2027-01-01T22:52:39+00:00"
   },
   {
    "ticker": "0700.HK",
@@ -295,7 +295,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "HKD",
-   "retrieved_at": "2027-01-01T22:51:43+00:00"
+   "retrieved_at": "2027-01-01T22:52:43+00:00"
   },
   {
    "ticker": "1398.HK",
@@ -307,7 +307,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "HKD",
-   "retrieved_at": "2027-01-01T22:51:45+00:00"
+   "retrieved_at": "2027-01-01T22:52:45+00:00"
   },
   {
    "ticker": "ORCL",
@@ -319,7 +319,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:38+00:00"
+   "retrieved_at": "2027-01-01T22:52:38+00:00"
   },
   {
    "ticker": "BAC",
@@ -331,7 +331,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:40+00:00"
+   "retrieved_at": "2027-01-01T22:52:40+00:00"
   },
   {
    "ticker": "600519.SS",
@@ -343,7 +343,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CNY",
-   "retrieved_at": "2027-01-01T22:51:44+00:00"
+   "retrieved_at": "2027-01-01T22:52:44+00:00"
   },
   {
    "ticker": "NOVN.SW",
@@ -355,7 +355,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2027-01-01T22:51:48+00:00"
+   "retrieved_at": "2027-01-01T22:52:48+00:00"
   },
   {
    "ticker": "SHEL.L",
@@ -367,7 +367,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2027-01-01T22:51:52+00:00"
+   "retrieved_at": "2027-01-01T22:52:52+00:00"
   },
   {
    "ticker": "AZN.L",
@@ -379,7 +379,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2027-01-01T22:51:52+00:00"
+   "retrieved_at": "2027-01-01T22:52:52+00:00"
   },
   {
    "ticker": "HSBA.L",
@@ -391,7 +391,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2027-01-01T22:51:52+00:00"
+   "retrieved_at": "2027-01-01T22:52:52+00:00"
   },
   {
    "ticker": "7203.T",
@@ -403,7 +403,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "JPY",
-   "retrieved_at": "2027-01-01T22:51:44+00:00"
+   "retrieved_at": "2027-01-01T22:52:44+00:00"
   },
   {
    "ticker": "NFLX",
@@ -415,7 +415,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:39+00:00"
+   "retrieved_at": "2027-01-01T22:52:39+00:00"
   },
   {
    "ticker": "NESN.SW",
@@ -427,7 +427,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2027-01-01T22:51:47+00:00"
+   "retrieved_at": "2027-01-01T22:52:46+00:00"
   },
   {
    "ticker": "MS",
@@ -439,7 +439,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:41+00:00"
+   "retrieved_at": "2027-01-01T22:52:41+00:00"
   },
   {
    "ticker": "OR.PA",
@@ -451,7 +451,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:49+00:00"
+   "retrieved_at": "2027-01-01T22:52:49+00:00"
   },
   {
    "ticker": "RY.TO",
@@ -463,7 +463,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CAD",
-   "retrieved_at": "2027-01-01T22:51:59+00:00"
+   "retrieved_at": "2027-01-01T22:52:58+00:00"
   },
   {
    "ticker": "SAP.DE",
@@ -475,7 +475,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:46+00:00"
+   "retrieved_at": "2027-01-01T22:52:46+00:00"
   },
   {
    "ticker": "GS",
@@ -487,7 +487,7 @@
    "fx_date": null,
    "fx_source": null,
    "currency": "USD",
-   "retrieved_at": "2027-01-01T22:51:41+00:00"
+   "retrieved_at": "2027-01-01T22:52:41+00:00"
   },
   {
    "ticker": "SHOP.TO",
@@ -499,7 +499,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CAD",
-   "retrieved_at": "2027-01-01T22:51:59+00:00"
+   "retrieved_at": "2027-01-01T22:52:59+00:00"
   },
   {
    "ticker": "SIE.DE",
@@ -511,7 +511,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:54+00:00"
+   "retrieved_at": "2027-01-01T22:52:53+00:00"
   },
   {
    "ticker": "8306.T",
@@ -523,7 +523,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "JPY",
-   "retrieved_at": "2027-01-01T22:51:44+00:00"
+   "retrieved_at": "2027-01-01T22:52:44+00:00"
   },
   {
    "ticker": "9988.HK",
@@ -535,7 +535,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "HKD",
-   "retrieved_at": "2027-01-01T22:51:43+00:00"
+   "retrieved_at": "2027-01-01T22:52:43+00:00"
   },
   {
    "ticker": "ITX.MC",
@@ -547,7 +547,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:55+00:00"
+   "retrieved_at": "2027-01-01T22:52:55+00:00"
   },
   {
    "ticker": "BHP.AX",
@@ -559,7 +559,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "AUD",
-   "retrieved_at": "2027-01-01T22:51:59+00:00"
+   "retrieved_at": "2027-01-01T22:52:59+00:00"
   },
   {
    "ticker": "ALV.DE",
@@ -571,7 +571,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:54+00:00"
+   "retrieved_at": "2027-01-01T22:52:54+00:00"
   },
   {
    "ticker": "MC.PA",
@@ -583,7 +583,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:48+00:00"
+   "retrieved_at": "2027-01-01T22:52:48+00:00"
   },
   {
    "ticker": "TTE.PA",
@@ -595,7 +595,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:49+00:00"
+   "retrieved_at": "2027-01-01T22:52:49+00:00"
   },
   {
    "ticker": "RELIANCE.NS",
@@ -619,7 +619,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "DKK",
-   "retrieved_at": "2027-01-01T22:51:47+00:00"
+   "retrieved_at": "2027-01-01T22:52:47+00:00"
   },
   {
    "ticker": "AIR.PA",
@@ -631,7 +631,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:50+00:00"
+   "retrieved_at": "2027-01-01T22:52:50+00:00"
   },
   {
    "ticker": "CBA.AX",
@@ -643,7 +643,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "AUD",
-   "retrieved_at": "2027-01-01T22:52:00+00:00"
+   "retrieved_at": "2027-01-01T22:52:59+00:00"
   },
   {
    "ticker": "IBE.MC",
@@ -655,7 +655,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:55+00:00"
+   "retrieved_at": "2027-01-01T22:52:55+00:00"
   },
   {
    "ticker": "SAN.MC",
@@ -667,7 +667,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:54+00:00"
+   "retrieved_at": "2027-01-01T22:52:54+00:00"
   },
   {
    "ticker": "DTE.DE",
@@ -679,7 +679,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:54+00:00"
+   "retrieved_at": "2027-01-01T22:52:54+00:00"
   },
   {
    "ticker": "SU.PA",
@@ -691,7 +691,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:50+00:00"
+   "retrieved_at": "2027-01-01T22:52:50+00:00"
   },
   {
    "ticker": "ABBN.SW",
@@ -703,7 +703,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2027-01-01T22:51:57+00:00"
+   "retrieved_at": "2027-01-01T22:52:56+00:00"
   },
   {
    "ticker": "SAF.PA",
@@ -715,7 +715,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:51+00:00"
+   "retrieved_at": "2027-01-01T22:52:51+00:00"
   },
   {
    "ticker": "HDFCBANK.NS",
@@ -739,7 +739,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2027-01-01T22:51:53+00:00"
+   "retrieved_at": "2027-01-01T22:52:53+00:00"
   },
   {
    "ticker": "UBSG.SW",
@@ -751,7 +751,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2027-01-01T22:51:56+00:00"
+   "retrieved_at": "2027-01-01T22:52:56+00:00"
   },
   {
    "ticker": "UCG.MI",
@@ -763,7 +763,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:55+00:00"
+   "retrieved_at": "2027-01-01T22:52:55+00:00"
   },
   {
    "ticker": "RMS.PA",
@@ -775,7 +775,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:49+00:00"
+   "retrieved_at": "2027-01-01T22:52:49+00:00"
   },
   {
    "ticker": "SAN.PA",
@@ -787,7 +787,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:50+00:00"
+   "retrieved_at": "2027-01-01T22:52:50+00:00"
   },
   {
    "ticker": "AI.PA",
@@ -799,7 +799,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:51+00:00"
+   "retrieved_at": "2027-01-01T22:52:51+00:00"
   },
   {
    "ticker": "BP.L",
@@ -811,7 +811,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "GBP",
-   "retrieved_at": "2027-01-01T22:51:53+00:00"
+   "retrieved_at": "2027-01-01T22:52:53+00:00"
   },
   {
    "ticker": "BNP.PA",
@@ -823,7 +823,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:51+00:00"
+   "retrieved_at": "2027-01-01T22:52:51+00:00"
   },
   {
    "ticker": "CFR.SW",
@@ -835,7 +835,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "CHF",
-   "retrieved_at": "2027-01-01T22:51:57+00:00"
+   "retrieved_at": "2027-01-01T22:52:57+00:00"
   },
   {
    "ticker": "ISP.MI",
@@ -847,7 +847,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:56+00:00"
+   "retrieved_at": "2027-01-01T22:52:56+00:00"
   },
   {
    "ticker": "ENEL.MI",
@@ -859,7 +859,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:56+00:00"
+   "retrieved_at": "2027-01-01T22:52:56+00:00"
   },
   {
    "ticker": "CS.PA",
@@ -871,7 +871,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:58+00:00"
+   "retrieved_at": "2027-01-01T22:52:58+00:00"
   },
   {
    "ticker": "PETR4.SA",
@@ -883,7 +883,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "BRL",
-   "retrieved_at": "2027-01-01T22:52:00+00:00"
+   "retrieved_at": "2027-01-01T22:53:00+00:00"
   },
   {
    "ticker": "EL.PA",
@@ -895,7 +895,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:58+00:00"
+   "retrieved_at": "2027-01-01T22:52:57+00:00"
   },
   {
    "ticker": "DG.PA",
@@ -907,7 +907,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:57+00:00"
+   "retrieved_at": "2027-01-01T22:52:57+00:00"
   },
   {
    "ticker": "VALE3.SA",
@@ -919,7 +919,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "BRL",
-   "retrieved_at": "2027-01-01T22:52:00+00:00"
+   "retrieved_at": "2027-01-01T22:53:00+00:00"
   },
   {
    "ticker": "DSY.PA",
@@ -931,7 +931,7 @@
    "fx_date": "2027-01-01",
    "fx_source": "Yahoo Finance",
    "currency": "EUR",
-   "retrieved_at": "2027-01-01T22:51:58+00:00"
+   "retrieved_at": "2027-01-01T22:52:58+00:00"
   }
  ],
  "previous_items": [
